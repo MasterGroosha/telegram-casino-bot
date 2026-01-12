@@ -1,6 +1,6 @@
 [bot]
 # Bot token. Obtain one from https://t.me/botfather
-token = "1234567890:AaBbCcDdEeFfGrOoShALlMmNnOoPpQqRrSs"
+token = "1234567890:AaBbCcDdEeFfGrOoShALlMmNnOoPpQqRrSs8278025731:AAELzFdLfCXAHBy4r15u8H_qwMo01rJ1qPw
 # Where to store users' data. Options: "memory", "redis".
 # Memory storage gets wiped upon bot restart, Redis uses persistency.
 fsm_mode = "redis"
